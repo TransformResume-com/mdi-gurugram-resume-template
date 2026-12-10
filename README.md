@@ -2,7 +2,7 @@
 
 [Use this template on Transform Resume](https://www.transformresume.com/templates/mdi-gurugram-resume-template?ref=github)
 
-![MDI Gurugram Resume Template template](https://pub-2a22aac0f1e34517967474821ddbc27c.r2.dev/uploads/templates/thumbnails/01a257c2-0efb-72cd-a2df-b309a10ed9b2/1796793943757.webp)
+![MDI Gurugram Resume Template](https://pub-2a22aac0f1e34517967474821ddbc27c.r2.dev/uploads/templates/thumbnails/01a257c2-0efb-72cd-a2df-b309a10ed9b2/1796793943757.webp)
 
 [Download the sample PDF](mdi-gurugram-resume-template.pdf)
 
